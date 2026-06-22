@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light;
+  --background: #f5e3cf;
+  --main: #795f3b;
+  --secondary: #a38b67;
+  --board-bg: #ebd8bc;
+  --white: #ffffff;
+  --undo-bg: #fbefdf;
+  --pill-bg: #795f3b14;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}

@@ -1,0 +1,43 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  border-radius: 16px;
+  background: var(--undo-bg);
+  backdrop-filter: blur(4px);
+}
+
+.overlayMessage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.overlayTitle {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--main);
+}
+
+.overlaySubtitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.overlayActions {
+  display: flex;
+  gap: 12px;
+}
+
+.overlayButton {
+  padding: 12px 20px;
+}

@@ -1,0 +1,11 @@
+.html {
+  background: var(--background);
+}
+
+.body {
+  font-family: var(--font-manrope), "Manrope Fallback", sans-serif;
+  background: radial-gradient(100% 280.37% at 0% 0%, #f6e4d0 0%, #f4e2cc 100%);
+  color: var(--secondary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

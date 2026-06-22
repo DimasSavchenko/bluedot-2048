@@ -1,0 +1,95 @@
+.header {
+  position: relative;
+  padding: 24px;
+}
+
+.mobileBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.desktopBar {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.scoreRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menuButton {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  background: var(--pill-bg);
+  cursor: pointer;
+}
+
+.menuButton:focus-visible {
+  outline: 2px solid var(--main);
+  outline-offset: 2px;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  border: none;
+  padding: 0;
+  background: rgb(67 51 32 / 24%);
+  cursor: pointer;
+}
+
+.menuPanel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 101;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  background: var(--background);
+  box-shadow: 0 8px 24px rgb(67 51 32 / 12%);
+}
+
+.menuLogo {
+  align-self: center;
+}
+
+.menuLogo svg {
+  display: block;
+  width: 100px;
+  height: auto;
+}
+
+.menuNewGame {
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .header {
+    padding: 40px 80px 24px;
+  }
+
+  .mobileBar {
+    display: none;
+  }
+
+  .desktopBar {
+    display: flex;
+  }
+}

@@ -1,0 +1,11 @@
+.cellGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+.cell {
+  border-radius: 12px;
+  background: #f5e3cf;
+  aspect-ratio: 1 / 1;
+}

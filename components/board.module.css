@@ -1,0 +1,30 @@
+/*
+ * Board grid tokens — cell size is derived from the tile layer width, not set
+ * explicitly on .cell. With max-w 460px, p-1 (4px), and gap-1 (4px):
+ * (460 - 8 padding - 12 gaps) / 4 = 110px per cell.
+ */
+.board {
+  --grid-cols: 4;
+  --grid-gap: 4px;
+  --cell-size: calc(
+    (100% - (var(--grid-cols) - 1) * var(--grid-gap)) / var(--grid-cols)
+  );
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  padding: 4px;
+  border-radius: 16px;
+  background: var(--board-bg);
+  touch-action: none;
+}
+
+.board:focus-visible {
+  outline: 3px solid var(--main);
+  outline-offset: 3px;
+}
+
+.tileLayer {
+  position: absolute;
+  inset: 4px;
+  z-index: 0;
+}

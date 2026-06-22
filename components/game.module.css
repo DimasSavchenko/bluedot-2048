@@ -1,0 +1,94 @@
+.shell {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.primaryButton {
+  font-family: var(--font-manrope), "Manrope Fallback", sans-serif;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  background: var(--main);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px 0 #4333204d;
+  transition: background-color 150ms ease;
+}
+
+.primaryButton:active,
+.primaryButton:hover {
+  background:
+    linear-gradient(0deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.12)),
+    #a38b67;
+}
+
+.primaryButton:focus-visible {
+  outline: 2px solid var(--main);
+  outline-offset: 2px;
+}
+
+.primaryButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.boardArea {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 24px;
+}
+
+@media (min-width: 640px) {
+  .boardArea {
+    padding: 48px 24px 16px;
+  }
+}
+
+.scoreBox {
+  min-width: 88px;
+  border-radius: 12px;
+  padding: 16px 24px;
+  background: var(--pill-bg);
+  text-align: center;
+}
+
+.scoreBoxBest {
+  border: 1px solid var(--board-bg);
+  background: transparent;
+}
+
+.scoreLabel {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: var(--secondary);
+}
+
+.scoreValue {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 24px;
+  color: var(--main);
+}

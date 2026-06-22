@@ -1,0 +1,14 @@
+# Environment variables
+.env*.local
+
+# Common ignores
+node_modules
+.pnpm-store/
+.next/
+.DS_Store
+
+# Playwright (keep committed *-snapshots/ baselines, ignore generated output)
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
